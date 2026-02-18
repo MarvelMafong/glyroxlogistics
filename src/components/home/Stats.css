@@ -1,0 +1,29 @@
+.stats {
+  background: linear-gradient(135deg, var(--teal-900), var(--teal-700));
+  color: white;
+  padding: 60px 0;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.statBox h3 {
+  font-size: 28px;
+  margin: 0;
+}
+
+.statBox p {
+  margin-top: 6px;
+  font-size: 14px;
+  opacity: .85;
+}
+
+@media(max-width:900px){
+  .statsGrid{
+    grid-template-columns: repeat(2,1fr);
+  }
+}

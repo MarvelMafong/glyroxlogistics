@@ -1,0 +1,156 @@
+.quoteSection{
+  padding: 64px 0 10px;
+  background: var(--bg);
+}
+
+.quoteKicker{
+  margin: 0 0 10px;
+  font-weight: 1000;
+  letter-spacing: .6px;
+  font-size: 12px;
+  color: rgba(7,47,51,.65);
+  text-transform: uppercase;
+  text-align: left;
+}
+
+/* FULL WIDTH GREEN STRIP */
+.quoteStrip{
+  width: 100%;
+  text-align: left;
+  border: 1px solid rgba(255,255,255,.16);
+  border-radius: var(--radius-xl);
+  padding: 18px 18px;
+
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  gap: 14px;
+
+  cursor: pointer;
+
+  color: #fff;
+  background:
+    radial-gradient(900px 280px at 18% 30%, rgba(255,122,47,.18), transparent 62%),
+    radial-gradient(700px 300px at 80% 0%, rgba(19,100,107,.22), transparent 60%),
+    linear-gradient(135deg, var(--teal-900), var(--teal-700));
+
+  box-shadow: 0 18px 44px rgba(0,0,0,.16);
+}
+
+.quoteStrip:hover{
+  transform: translateY(-1px);
+  transition: transform .16s ease;
+}
+
+.quoteStripLeft{
+  min-width: 0;
+}
+
+.quoteStripTitle{
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: -0.5px;
+  font-weight: 1000;
+}
+
+.quoteStripSub{
+  margin: 8px 0 0;
+  color: rgba(255,255,255,.86);
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 70ch;
+}
+
+.quoteStripRight{
+  flex: 0 0 auto;
+}
+
+.quoteStripBtn{
+  display:inline-flex;
+  align-items:center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.18);
+  background: rgba(255,255,255,.10);
+  font-weight: 1000;
+  white-space: nowrap;
+}
+
+.quoteStripBtn svg{
+  width: 18px;
+  height: 18px;
+}
+
+.quotePanel{
+  margin-top: 12px;
+  padding: 14px;
+  border-radius: var(--radius-xl);
+}
+
+.quoteForm{
+  width: 100%;
+}
+
+.quoteGrid{
+  display:grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.fieldFull{
+  grid-column: 1 / -1;
+}
+
+.quoteActions{
+  margin-top: 12px;
+  display:flex;
+  align-items:center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.quoteStatus{
+  margin: 0;
+  font-weight: 900;
+  font-size: 13px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(10,59,64,.12);
+  background: rgba(7,47,51,.04);
+  color: rgba(7,47,51,.80);
+}
+
+.quoteStatus.ok{
+  border-color: rgba(19,100,107,.25);
+  background: rgba(19,100,107,.08);
+}
+
+.quoteStatus.err{
+  border-color: rgba(255,0,0,.18);
+  background: rgba(255,0,0,.06);
+}
+
+/* Mobile */
+@media (max-width: 900px){
+  .quoteGrid{
+    grid-template-columns: 1fr;
+  }
+
+  /* keep left-aligned even on mobile */
+  .quoteKicker{ text-align: left; }
+  .quoteStrip{ text-align: left; }
+
+  .quoteStrip{
+    padding: 16px;
+    align-items: flex-start;
+  }
+
+  .quoteStripRight{
+    margin-top: 6px;
+  }
+
+  .quoteStripTitle{
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,133 @@
+.statsSection{
+  padding: 72px 0;
+  background: var(--bg);
+}
+
+/* Less round overall container */
+.statsCard{
+  border-radius: 22px; /* was var(--radius-xl) */
+  background: linear-gradient(
+    135deg,
+    rgba(7,47,51,0.06),
+    rgba(255,122,47,0.06)
+  );
+  border: 1px solid rgba(10,59,64,.12);
+  box-shadow: 0 18px 44px rgba(7,47,51,.08);
+  overflow: hidden;
+}
+
+/* Header LEFT aligned */
+.statsHeader{
+  padding: 22px 18px 10px;
+  max-width: 820px;
+  text-align: left;
+}
+
+.statsKicker{
+  margin: 0;
+  display: inline-flex;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(19,100,107,0.10);
+  border: 1px solid rgba(19,100,107,0.18);
+  color: var(--teal-900);
+  font-weight: 900;
+  font-size: 12px;
+  letter-spacing: .4px;
+}
+
+.statsTitle{
+  margin: 12px 0 0;
+  font-size: 30px;
+  letter-spacing: -0.6px;
+  color: var(--teal-900);
+}
+
+/* Removed bulky sub text */
+.statsSub{
+  display: none;
+}
+
+.statsGrid{
+  padding: 14px 18px 20px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+/* Cards slightly smaller + less round */
+.statItem{
+  background: rgba(255,255,255,.78);
+  border: 1px solid rgba(10,59,64,.12);
+  border-radius: 14px;     /* was 18px */
+  padding: 14px 14px;      /* was 16px 14px */
+  box-shadow: 0 12px 30px rgba(7,47,51,.08);
+}
+
+.statTop{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+/* Icon: centered + bigger */
+.statIcon{
+  width: 46px;            /* was 42px */
+  height: 46px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(7,47,51,.06);
+  border: 1px solid rgba(10,59,64,.10);
+}
+
+.statIcon svg{
+  width: 22px;           /* was 20px */
+  height: 22px;
+  color: var(--teal-900);
+}
+
+.statDot{
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(10,59,64,.18);
+}
+.statDot.on{
+  background: linear-gradient(135deg, var(--orange), var(--orange-2));
+  box-shadow: 0 10px 18px rgba(255,122,47,.22);
+}
+
+.statValue{
+  margin: 0;
+  font-weight: 1000;
+  letter-spacing: -0.5px;
+  color: var(--teal-900);
+  font-size: 21px; /* slightly smaller */
+}
+
+.statLabel{
+  margin: 6px 0 0;
+  color: rgba(7,47,51,.70);
+  font-weight: 800;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+/* Responsive */
+@media (max-width: 1100px){
+  .statsGrid{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 650px){
+  .statsTitle{ font-size: 24px; }
+  .statsGrid{ grid-template-columns: 1fr; }
+
+  /* If you want the header centered ONLY on mobile */
+  .statsHeader{
+    text-align: left; /* keep left like you asked */
+  }
+}

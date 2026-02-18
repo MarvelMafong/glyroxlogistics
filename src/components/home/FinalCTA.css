@@ -1,0 +1,99 @@
+.cta {
+  padding-top: 10px;
+}
+
+.ctaCard {
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(10, 59, 64, 0.12);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  background:
+    radial-gradient(900px 260px at 20% 0%, rgba(255, 122, 47, 0.20), transparent 60%),
+    radial-gradient(700px 260px at 80% 0%, rgba(19, 100, 107, 0.18), transparent 60%),
+    linear-gradient(135deg, rgba(7, 47, 51, 0.06), rgba(7, 47, 51, 0.10));
+  padding: 18px;
+}
+
+.ctaTop {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: 14px;
+  align-items: end;
+}
+
+.ctaKicker {
+  margin: 0;
+  font-weight: 1000;
+  letter-spacing: 0.6px;
+  font-size: 12px;
+  color: rgba(7, 47, 51, 0.65);
+  text-transform: uppercase;
+}
+
+.ctaTitle {
+  margin: 10px 0 0;
+  font-size: clamp(22px, 2.6vw, 32px);
+  line-height: 1.1;
+  letter-spacing: -0.6px;
+  color: var(--teal-900);
+}
+
+.ctaAccent {
+  color: var(--teal-700);
+}
+
+.ctaSub {
+  margin: 10px 0 0;
+  color: rgba(7, 47, 51, 0.72);
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 62ch;
+}
+
+.ctaBtns {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.ctaBtns .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.ctaMini {
+  margin-top: 14px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ctaMini span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.70);
+  border: 1px solid rgba(10, 59, 64, 0.10);
+  font-weight: 1000;
+  font-size: 12px;
+  color: rgba(7, 47, 51, 0.75);
+}
+
+.ctaMini svg {
+  color: var(--orange);
+}
+
+/* ✅ Responsive */
+@media (max-width: 900px) {
+  .ctaTop {
+    grid-template-columns: 1fr;
+  }
+  .ctaBtns {
+    justify-content: flex-start;
+  }
+}

@@ -1,0 +1,163 @@
+/* ===========================
+   NAVBAR.CSS (FULL CLEAN)
+   - fixes extra empty space
+   - no underline
+   - no wrapping (uses scroll if tight)
+   - logo big
+   =========================== */
+
+/* remove ALL link underline globally inside navbar */
+.navWrap a,
+.navWrap a:visited,
+.navWrap a:hover,
+.navWrap a:active {
+  text-decoration: none !important;
+}
+
+/* also ensure buttons look clean */
+.navWrap button {
+  text-decoration: none;
+  font-family: inherit;
+}
+
+/* wrapper */
+.navWrap{
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(10px);
+  background: rgba(244, 250, 249, 0.75);
+  border-bottom: 1px solid rgba(10, 59, 64, 0.10);
+}
+
+/* IMPORTANT:
+   Use a 3-column GRID so spacing is controlled:
+   [logo] [nav links] [buttons]
+   This removes that useless gap before the buttons.
+*/
+.navInner{
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 0;
+}
+
+/* Brand */
+.brand{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 900;
+  letter-spacing: .2px;
+  min-width: 0;
+}
+
+/* Logo size */
+.brandLogo{
+  height: 80px;   /* big logo */
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* Optional brand text */
+.brandText{
+  font-size: 18px;
+  color: var(--teal-900);
+}
+
+/* NAV LINKS AREA (middle column) */
+.nav{
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* pushes links more to the right */
+  gap: 12px;                 /* reduce space between nav items */
+  padding-left: 18px;        /* space between logo and nav */
+  white-space: nowrap;
+  flex-wrap: nowrap;
+  min-width: 0;
+
+  /* if screen is tight, scroll instead of wrapping */
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.nav::-webkit-scrollbar{ display: none; }
+
+/* Links */
+.navLink{
+  font-weight: 700;
+  font-size: 14px;
+  color: rgba(7,47,51,.78);
+  padding: 8px 10px;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transition: background .15s ease, color .15s ease;
+  text-decoration: none !important;
+}
+
+.navLink:hover{
+  background: rgba(10, 59, 64, 0.06);
+}
+
+.navLink.active{
+  background: rgba(255, 122, 47, 0.16);
+  color: var(--teal-900);
+}
+
+/* ACTION BUTTONS (right column) */
+.navActions{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+/* Burger */
+.burger{
+  display: none;
+  border: 1px solid rgba(10,59,64,.18);
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px 11px;
+  cursor: pointer;
+}
+.burger svg{
+  width: 20px;
+  height: 20px;
+  color: var(--teal-900);
+}
+
+/* Mobile Menu */
+.mobileMenu{
+  border-top: 1px solid rgba(10,59,64,.10);
+  background: rgba(244, 250, 249, 0.98);
+}
+
+.mobileInner{
+  display: grid;
+  gap: 10px;
+  padding: 14px 0 18px;
+}
+
+.mobileBtns{
+  display: grid;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+/* Responsive */
+@media (max-width: 900px){
+  .hide-mobile{ display: none !important; }
+  .burger{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+  }
+
+  /* keep logo smaller on mobile so it doesn't take too much space */
+  .brandLogo{ height: 54px; }
+}

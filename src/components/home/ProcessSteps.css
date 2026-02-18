@@ -1,0 +1,121 @@
+.processSection{
+  padding: 70px 0;
+  background: linear-gradient(180deg, rgba(7,47,51,0.04), rgba(244,250,249,1));
+}
+
+.processHeader{
+  max-width: 760px;
+}
+
+.processKicker{
+  margin: 0;
+  display: inline-flex;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255, 122, 47, 0.14);
+  border: 1px solid rgba(255, 122, 47, 0.18);
+  color: var(--teal-900);
+  font-weight: 900;
+  font-size: 12px;
+  letter-spacing: .4px;
+}
+
+.processTitle{
+  margin: 12px 0 0;
+  font-size: 32px;
+  letter-spacing: -0.6px;
+  color: var(--teal-900);
+}
+
+.processSub{
+  margin: 12px 0 0;
+  color: var(--muted);
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.processGrid{
+  margin-top: 26px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.processCard{
+  position: relative;
+  padding: 18px;
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+  border: 1px solid rgba(10,59,64,.12);
+  box-shadow: 0 14px 40px rgba(7,47,51,.08);
+  overflow: hidden;
+}
+
+.processTop{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.processIcon{
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(7,47,51,.06);
+  border: 1px solid rgba(10,59,64,.10);
+}
+
+.processIcon svg{
+  width: 20px;
+  height: 20px;
+  color: var(--teal-900);
+}
+
+.processNum{
+  font-weight: 1000;
+  color: rgba(7,47,51,.55);
+  font-size: 13px;
+  letter-spacing: .8px;
+}
+
+.processH3{
+  margin: 14px 0 0;
+  font-size: 15px;
+  color: var(--teal-900);
+  letter-spacing: -0.2px;
+}
+
+.processP{
+  margin: 8px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.processLine{
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 4px;
+  background: linear-gradient(90deg, rgba(19,100,107,.65), rgba(255,122,47,.75));
+  opacity: .95;
+}
+
+.processCard:hover{
+  transform: translateY(-2px);
+  transition: transform .18s ease;
+}
+
+/* Responsive */
+@media (max-width: 1100px){
+  .processGrid{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 650px){
+  .processTitle{ font-size: 26px; }
+  .processGrid{ grid-template-columns: 1fr; }
+}

@@ -1,0 +1,104 @@
+.whySection{
+  padding: 70px 0;
+  background: var(--bg);
+}
+
+.whyGrid{
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+/* Image */
+.whyImageWrap{
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.whyImageWrap img{
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Content */
+.whyContent{
+  text-align: left; /* force left alignment */
+}
+
+/* Title */
+.whyContent h2{
+  margin: 0;
+  font-size: 32px;
+  color: var(--teal-900);
+  letter-spacing: -0.5px;
+  text-align: left;
+}
+
+/* Intro paragraph */
+.whyIntro{
+  margin-top: 14px;
+  color: var(--muted);
+  line-height: 1.6;
+  font-size: 15px;
+  text-align: left;
+  max-width: 560px;
+}
+
+/* List */
+.whyList{
+  margin-top: 26px;
+  display: grid;
+  gap: 18px;
+}
+
+/* Each item */
+.whyItem{
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+/* Icon */
+.whyItem svg{
+  color: var(--orange);
+  min-width: 22px;
+  width: 22px;
+  height: 22px;
+  margin-top: 4px;
+}
+
+/* Heading aligned exactly with text block */
+.whyItem h4{
+  margin: 0;
+  font-size: 15px;
+  color: var(--teal-900);
+  text-align: left;
+}
+
+/* Description */
+.whyItem p{
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.5;
+  text-align: left;
+}
+
+/* Mobile */
+@media (max-width: 900px){
+  .whyGrid{
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .whyContent h2{
+    font-size: 26px;
+  }
+
+  .whyContent{
+    text-align: left; /* still left aligned on mobile */
+  }
+}

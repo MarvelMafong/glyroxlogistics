@@ -1,0 +1,190 @@
+.servicesSection{
+  padding: 72px 0;
+  background: var(--bg);
+}
+
+/* ✅ no underline anywhere in this section */
+.servicesSection a,
+.servicesSection a:visited,
+.servicesSection a:hover,
+.servicesSection a:active{
+  text-decoration: none;
+}
+
+.servicesTop{
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+/* ✅ keep desktop left aligned */
+.servicesTopLeft{
+  text-align: left;
+  max-width: 720px;
+}
+
+.servicesKicker{
+  margin: 0;
+  display: inline-flex;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(19,100,107,0.10);
+  border: 1px solid rgba(19,100,107,0.18);
+  color: var(--teal-900);
+  font-weight: 900;
+  font-size: 12px;
+  letter-spacing: .4px;
+}
+
+.servicesTitle{
+  margin: 12px 0 0;
+  font-size: 30px;
+  letter-spacing: -0.6px;
+  color: var(--teal-900);
+}
+
+/* ✅ removed subtitle completely */
+
+.servicesTopCtas{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.servicesBtn{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.servicesGrid{
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.serviceCard{
+  position: relative;
+  overflow: hidden;
+  padding: 16px 14px;
+  border-radius: 20px;
+  background: rgba(255,255,255,.82);
+  border: 1px solid rgba(10,59,64,.12);
+  box-shadow: 0 18px 44px rgba(7,47,51,.08);
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+
+.serviceCard:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 22px 58px rgba(7,47,51,.10);
+  border-color: rgba(255,122,47,.35);
+}
+
+.serviceGlow{
+  position: absolute;
+  right: -110px;
+  top: -110px;
+  width: 260px;
+  height: 260px;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(255,122,47,.18), transparent 62%);
+  pointer-events: none;
+}
+
+/* ✅ add a tiny premium color, not loud */
+.serviceIcon{
+  width: 46px;
+  height: 46px;
+  border-radius: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(180deg, rgba(255,122,47,.10), rgba(19,100,107,.06));
+  border: 1px solid rgba(10,59,64,.10);
+}
+
+.serviceIcon svg{
+  width: 22px;
+  height: 22px;
+  color: var(--teal-900);
+  filter: drop-shadow(0 10px 18px rgba(255,122,47,.10));
+}
+
+.serviceTitle{
+  margin: 12px 0 0;
+  font-size: 16px;
+  font-weight: 1000;
+  color: var(--teal-900);
+}
+
+.serviceDesc{
+  margin: 8px 0 0;
+  color: rgba(7,47,51,.72);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+/* ✅ footer now = non-clickable info pills (no Get pricing) */
+.serviceFooter{
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.serviceMeta{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  font-weight: 900;
+  font-size: 12px;
+  color: rgba(7,47,51,.72);
+
+  padding: 8px 10px;
+  border-radius: 999px;
+  background: rgba(10,59,64,.05);
+  border: 1px solid rgba(10,59,64,.10);
+}
+
+.serviceMeta svg{
+  width: 15px;
+  height: 15px;
+  color: rgba(255,122,47,.95);
+}
+
+@media (max-width: 1100px){
+  .servicesGrid{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 650px){
+  .servicesTitle{ font-size: 24px; }
+  .servicesGrid{ grid-template-columns: 1fr; }
+
+  /* mobile still superb */
+  .servicesTopCtas{ width: 100%; }
+  .servicesBtn{ width: 100%; }
+}
+@media (max-width: 650px){
+  .serviceFooter{
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* two per row */
+    gap: 10px;
+  }
+
+  .serviceMeta, .servicePill{
+    width: 100%;
+    justify-content: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}

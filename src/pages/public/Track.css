@@ -1,0 +1,224 @@
+.trackHead{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.trackTitle{
+  margin:0;
+  font-size: 34px;
+  letter-spacing: -0.7px;
+  color: var(--teal-900);
+}
+
+.trackSub{ margin-top: 8px; max-width: 720px; }
+
+.trackBack{
+  font-weight: 1000;
+  color: var(--teal-900);
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(10,59,64,.12);
+  background: rgba(255,255,255,.6);
+}
+.trackBack:hover{ background: rgba(255,255,255,.95); }
+
+.trackCard{ padding: 14px; }
+
+.trackForm{
+  display:flex;
+  gap: 10px;
+  align-items:center;
+  flex-wrap: wrap;
+}
+
+.trackInputWrap{
+  flex: 1;
+  min-width: min(520px, 100%);
+  display:flex;
+  align-items:center;
+  gap: 10px;
+  padding: 12px 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(10,59,64,.14);
+  background: rgba(7,47,51,.04);
+}
+
+.trackIcon{ color: rgba(7,47,51,.7); }
+
+.trackInput{
+  width:100%;
+  border:none;
+  outline:none;
+  background:transparent;
+  font-weight: 900;
+  letter-spacing: .6px;
+  color: var(--teal-900);
+}
+
+.trackBtn{ padding: 12px 14px; }
+
+.trackError{
+  margin-top: 10px;
+  display:flex;
+  gap: 8px;
+  align-items:center;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 125, 0, .25);
+  background: rgba(255, 125, 0, .08);
+  color: rgba(7,47,51,.9);
+  font-weight: 900;
+}
+
+.trackGrid{
+  margin-top: 14px;
+  display:grid;
+  gap: 14px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.trackSummary{ padding: 16px; }
+.trackTimeline{ padding: 16px; }
+
+.trackBadgeRow{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.trackBadge{
+  display:inline-flex;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-weight: 1000;
+  background: rgba(7,47,51,.10);
+  border: 1px solid rgba(10,59,64,.16);
+  color: var(--teal-900);
+}
+
+.trackMini{ color: rgba(7,47,51,.72); font-weight: 900; }
+
+.trackMetaRow{
+  margin-top: 12px;
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.trackMeta{
+  display:flex;
+  gap: 10px;
+  align-items:flex-start;
+  padding: 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(10,59,64,.12);
+  background: rgba(255,255,255,.55);
+}
+
+.trackLabel{
+  margin:0;
+  font-size: 12px;
+  font-weight: 1000;
+  color: rgba(7,47,51,.62);
+  text-transform: uppercase;
+  letter-spacing: .6px;
+}
+.trackValue{
+  margin: 2px 0 0;
+  font-weight: 1000;
+  color: var(--teal-900);
+}
+
+.trackLocation{
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(10,59,64,.12);
+  background: rgba(255,255,255,.55);
+}
+
+.trackSmallGrid{
+  margin-top: 10px;
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.trackSmall{
+  padding: 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(10,59,64,.12);
+  background: rgba(255,255,255,.55);
+}
+
+.trackHint{ margin-top: 10px; }
+.trackLink{
+  font-weight: 900;
+  color: rgba(7,47,51,.82);
+  word-break: break-all;
+}
+
+.trackTimelineTitle{
+  margin:0 0 10px;
+  font-size: 18px;
+  font-weight: 1000;
+  color: var(--teal-900);
+}
+
+.timelineList{ display:grid; gap: 12px; }
+
+.timelineItem{
+  display:grid;
+  grid-template-columns: 16px 1fr;
+  gap: 10px;
+}
+
+.timelineDot{
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-top: 6px;
+  background: var(--orange);
+  box-shadow: 0 0 0 5px rgba(255,125,0,.14);
+}
+
+.timelineTop{
+  display:flex;
+  justify-content:space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.timelineStatus{
+  margin:0;
+  font-weight: 1000;
+  color: var(--teal-900);
+}
+
+.timelineTime{
+  margin:0;
+  font-weight: 900;
+  color: rgba(7,47,51,.62);
+}
+
+.timelineLoc{
+  margin: 4px 0 0;
+  color: rgba(7,47,51,.78);
+  font-weight: 800;
+}
+
+@media (max-width: 920px){
+  .trackGrid{ grid-template-columns: 1fr; }
+}
+
+@media (max-width: 560px){
+  .trackTitle{ font-size: 28px; }
+  .trackMetaRow{ grid-template-columns: 1fr; }
+  .trackSmallGrid{ grid-template-columns: 1fr; }
+}

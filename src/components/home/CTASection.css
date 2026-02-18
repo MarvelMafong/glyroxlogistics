@@ -1,0 +1,96 @@
+.ctaSection{
+  padding: 70px 0;
+}
+
+.ctaCard{
+  display:grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 26px;
+  padding: 28px;
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(10,59,64,.12);
+  background:
+    radial-gradient(800px 400px at 70% 10%, rgba(255,122,47,.25), transparent 60%),
+    linear-gradient(135deg, var(--teal-900), var(--teal-700));
+  color: white;
+  overflow: hidden;
+  position: relative;
+}
+
+.ctaKicker{
+  margin:0;
+  font-weight: 1000;
+  font-size: 12px;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+  opacity: .8;
+}
+
+.ctaTitle{
+  margin: 8px 0 0;
+  font-size: 30px;
+  letter-spacing: -0.6px;
+}
+
+.ctaTitle span{
+  color: #ffe7d9;
+}
+
+.ctaText{
+  margin: 10px 0 0;
+  font-size: 15px;
+  opacity: .9;
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+.ctaButtons{
+  margin-top: 16px;
+  display:flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.ctaRight{
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.18);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.ctaNewsletterTitle{
+  margin:0;
+  font-weight: 1000;
+  font-size: 15px;
+}
+
+.ctaForm{
+  margin-top: 12px;
+  display:flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ctaInput{
+  flex:1;
+  min-width: 180px;
+  padding: 12px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.25);
+  background: rgba(255,255,255,.12);
+  color:white;
+  outline:none;
+}
+
+.ctaInput::placeholder{
+  color: rgba(255,255,255,.75);
+}
+
+@media (max-width: 900px){
+  .ctaCard{
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,270 @@
+/* src/components/home/Hero.css  ✅ FULL CLEAN VERSION (NO DUPLICATES) */
+
+.hero{
+  position: relative;
+  overflow: hidden;
+
+  /* ✅ reduced gradients */
+  background:
+    radial-gradient(1100px 460px at 70% 12%, rgba(255,122,47,.14), transparent 62%),
+    radial-gradient(900px 520px at 16% 28%, rgba(19,100,107,.16), transparent 60%),
+    linear-gradient(135deg, var(--teal-900), var(--teal-700));
+
+  color: #fff;
+  padding: 44px 0 64px;
+}
+
+.heroWave{
+  position: absolute;
+  left: 0; right: 0; bottom: -1px;
+  height: 56px;
+  background: linear-gradient(180deg, rgba(0,0,0,0), rgba(244,250,249,1));
+}
+
+.heroGrid{
+  display: grid;
+  grid-template-columns: 1.2fr 0.9fr;
+  gap: 28px;
+  align-items: center;
+}
+
+/* ✅ force left alignment (desktop + mobile) */
+.heroLeft{ text-align: left; }
+.badge,
+.heroTitle,
+.heroSub,
+.heroMini,
+.heroCtas{ text-align: left; }
+
+.badge{
+  display: inline-flex;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.10);
+  border: 1px solid rgba(255,255,255,.18);
+  font-weight: 800;
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+.heroTitle{
+  margin: 0;
+  font-size: 44px;
+  line-height: 1.05;
+  letter-spacing: -0.8px;
+}
+
+.heroAccent{
+  color: #ffe7d9;
+}
+
+.heroSub{
+  margin: 14px 0 0;
+  color: rgba(255,255,255,.86);
+  font-size: 15px;
+  line-height: 1.6;
+  max-width: 560px;
+}
+
+/* ✅ desktop trackbar */
+.trackBar{
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: 44px 1fr auto;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.10);
+  border: 1px solid rgba(255,255,255,.18);
+}
+
+.trackIcon{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.12);
+}
+
+/* ✅ input NOT white: teal glass */
+.trackInput{
+  min-width: 0;
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(19,100,107,0.28);
+  padding: 12px 14px;
+  border-radius: 14px;
+  color: #fff;
+  outline: none;
+}
+.trackInput:focus{
+  border-color: rgba(255,255,255,.28);
+  background: rgba(19,100,107,0.34);
+}
+.trackInput::placeholder{
+  color: rgba(255,255,255,.62);
+}
+
+.trackBtn{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+/* CTA buttons */
+.heroCtas{
+  margin-top: 14px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ghost{
+  background: rgba(255,255,255,.10);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,.18);
+}
+.ghost:hover{ background: rgba(255,255,255,.14); }
+
+/* ✅ stronger contrast for Talk to support */
+.heroSupportBtn{
+  background: rgba(255,255,255,.16);
+  border: 1px solid rgba(255,255,255,.28);
+}
+.heroSupportBtn:hover{
+  background: rgba(255,255,255,.22);
+}
+
+.heroMini{
+  margin-top: 14px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  color: rgba(255,255,255,.80);
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.heroVisual{
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* visual card */
+.visualCard{
+  width: 100%;
+  max-width: 460px;
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(255,255,255,.18);
+  background: rgba(255,255,255,.08);
+  box-shadow: 0 18px 44px rgba(0,0,0,.18);
+  overflow: hidden;
+  position: relative;
+}
+
+.visualHeroImgWrap{
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.visualHeroImg{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transform: scale(1.06);
+  filter: saturate(1.05) contrast(1.02);
+}
+
+.visualHeroOverlay{
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(800px 420px at 20% 10%, rgba(255,255,255,.10), rgba(255,255,255,0) 55%),
+    linear-gradient(180deg, rgba(7,47,51,.10), rgba(7,47,51,.55));
+}
+
+.visualTop{
+  height: 260px;
+  position: relative;
+  z-index: 1;
+}
+
+.visualTag{
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(7,47,51,.55);
+  border: 1px solid rgba(255,255,255,.18);
+  font-weight: 900;
+  font-size: 13px;
+}
+
+.visualBottom{
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding: 14px;
+}
+
+.stat{
+  padding: 12px;
+  border-radius: 14px;
+  background: rgba(255,255,255,.10);
+  border: 1px solid rgba(255,255,255,.16);
+}
+
+.statNum{
+  margin: 0;
+  font-weight: 1000;
+  font-size: 18px;
+}
+
+.statText{
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: rgba(255,255,255,.80);
+  font-weight: 800;
+}
+
+/* ✅ MOBILE */
+@media (max-width: 900px){
+  .heroGrid{ grid-template-columns: 1fr; }
+  .heroTitle{ font-size: 36px; }
+  .heroVisual{ justify-content: flex-start; margin-top: 16px; }
+
+  /* ✅ one clean block (no awkward icon bubble) */
+  .trackBar{
+    grid-template-columns: 1fr;
+    border-radius: 18px;
+    padding: 12px;
+  }
+
+  .trackIcon{ display: none; }
+
+  .trackInput{
+    width: 100%;
+    border-radius: 16px;
+    padding: 14px 14px;
+  }
+
+  .trackBtn{
+    width: 100%;
+    justify-content: center;
+  }
+
+  .visualTop{ height: 220px; }
+}
+
+@media (max-width: 560px){
+  .heroTitle{ font-size: 34px; }
+  .visualCard{ max-width: 100%; }
+}

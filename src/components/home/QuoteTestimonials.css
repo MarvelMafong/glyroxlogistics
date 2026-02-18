@@ -1,0 +1,213 @@
+.qt {
+  padding-top: 14px;
+}
+
+.qtHead {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.qtKicker {
+  margin: 0;
+  font-weight: 1000;
+  letter-spacing: 0.6px;
+  font-size: 12px;
+  color: rgba(7, 47, 51, 0.65);
+  text-transform: uppercase;
+}
+
+.qtTitle {
+  margin: 10px 0 0;
+  font-size: clamp(22px, 2.4vw, 30px);
+  line-height: 1.12;
+  letter-spacing: -0.5px;
+  color: var(--teal-900);
+}
+
+.qtAccent {
+  color: var(--teal-700);
+}
+
+.qtSub {
+  margin: 10px 0 0;
+  color: rgba(7, 47, 51, 0.72);
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 62ch;
+}
+
+.qtControls {
+  display: inline-flex;
+  gap: 10px;
+}
+
+.qtBtn {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  border: 1px solid rgba(10, 59, 64, 0.14);
+  background: rgba(255, 255, 255, 0.8);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease, border 0.15s ease;
+}
+.qtBtn:hover {
+  border-color: rgba(255, 122, 47, 0.28);
+}
+.qtBtn:active {
+  transform: translateY(1px);
+}
+.qtBtn svg {
+  width: 20px;
+  height: 20px;
+  color: var(--teal-900);
+}
+
+.qtGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 14px;
+  align-items: stretch;
+}
+
+/* Left image */
+.qtMediaInner {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid rgba(10, 59, 64, 0.12);
+  box-shadow: var(--shadow);
+  background: rgba(255, 255, 255, 0.8);
+  min-height: 320px;
+}
+
+.qtImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.qtBadge {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(7, 47, 51, 0.62);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #fff;
+  font-weight: 1000;
+  font-size: 12px;
+}
+
+/* Right card */
+.qtCard {
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(10, 59, 64, 0.12);
+  box-shadow: var(--shadow);
+  background: rgba(255, 255, 255, 0.85);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 320px;
+}
+
+.qtStars {
+  display: inline-flex;
+  gap: 6px;
+  color: var(--orange);
+}
+.qtStars svg {
+  width: 16px;
+  height: 16px;
+}
+
+.qtBody {
+  margin-top: 10px;
+}
+
+.qtText {
+  margin: 0;
+  color: rgba(7, 47, 51, 0.78);
+  font-size: 15px;
+  line-height: 1.75;
+  font-weight: 700;
+}
+
+.qtPerson {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.qtAvatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-weight: 1000;
+  letter-spacing: 0.4px;
+  color: #fff;
+  background: linear-gradient(135deg, var(--teal-900), var(--teal-700));
+  border: 1px solid rgba(10, 59, 64, 0.14);
+}
+
+.qtName {
+  margin: 0;
+  font-weight: 1000;
+  color: var(--teal-900);
+  font-size: 14px;
+}
+
+.qtRole {
+  margin: 4px 0 0;
+  color: rgba(7, 47, 51, 0.62);
+  font-weight: 800;
+  font-size: 12px;
+}
+
+.qtDots {
+  margin-top: 14px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.qtDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(10, 59, 64, 0.22);
+  background: rgba(7, 47, 51, 0.10);
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.qtDot.active {
+  background: rgba(255, 122, 47, 0.55);
+  border-color: rgba(255, 122, 47, 0.55);
+  transform: scale(1.15);
+}
+
+/* ✅ Mobile: stacked, no fixed widths */
+@media (max-width: 900px) {
+  .qtGrid {
+    grid-template-columns: 1fr;
+  }
+  .qtMediaInner,
+  .qtCard {
+    min-height: auto;
+  }
+  .qtMediaInner {
+    height: 240px;
+  }
+}

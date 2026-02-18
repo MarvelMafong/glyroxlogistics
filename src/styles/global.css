@@ -1,0 +1,20 @@
+/* src/styles/global.css */
+
+/* Optional: smoother text */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Links */
+a { color: inherit; }
+a:hover { text-decoration: none; }
+
+/* Images behave */
+img { max-width: 100%; height: auto; display: block; }
+
+/* Simple responsive defaults */
+@media (max-width: 720px) {
+  .section { padding: 22px 0; }
+  .container { width: min(1200px, calc(100% - 24px)); }
+}

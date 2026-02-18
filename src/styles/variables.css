@@ -1,0 +1,19 @@
+/* src/styles/variables.css */
+:root {
+  --bg: #F6F8FB;
+  --surface: #EEF2F6;
+  --line: rgba(10,59,64,.12);
+
+  --teal-900: #0B2E34;
+  --teal-800: #0E3A46;
+  --teal-700: #124B57;
+
+  --orange: #F47C2C;
+  --orange-hover: #E56A1C;
+
+  --text: #0D1720;
+  --muted: rgba(7,47,51,.72);
+
+  --radius-lg: 12px;
+  --radius-xl: 14px;
+}
